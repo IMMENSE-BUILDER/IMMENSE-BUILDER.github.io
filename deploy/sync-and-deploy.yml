@@ -1,0 +1,70 @@
+name: Sync GitHub & Deploy Pages
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # Authoritative server-side sync every 30 minutes
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    # Allows instant rebuilds whenever another repo sends a dispatch event
+    types: [repo-updated]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-sync"
+  cancel-in-progress: false
+
+jobs:
+  sync-build-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Sync live GitHub profile, repos, and contribution graph
+        env:
+          GH_SYNC_TOKEN: ${{ secrets.GH_SYNC_TOKEN || github.token }}
+          GITHUB_USERNAME: IMMENSE-BUILDER
+        run: node scripts/sync-github.mjs
+
+      - name: Commit updated snapshot if changed
+        run: |
+          if [ -n "$(git status --porcelain src/data/contributions.json src/data/live-snapshot.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/contributions.json src/data/live-snapshot.json
+            git commit -m "chore(sync): update GitHub snapshot [skip ci]"
+            git push
+          else
+            echo "Snapshot unchanged."
+          fi
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

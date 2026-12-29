@@ -1,0 +1,374 @@
+{
+  "syncedAt": "2026-12-29T09:16:36.020Z",
+  "snapshotDate": "2026-12-29",
+  "profile": {
+    "name": "Satyam kumar",
+    "handle": "IMMENSE-BUILDER",
+    "bio": "Dedicated to the cause of my projects!",
+    "location": "Delhi",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/255174018?v=4",
+    "githubUrl": "https://github.com/IMMENSE-BUILDER",
+    "createdAt": "2026-01-15T17:22:24Z",
+    "followers": 2,
+    "following": 15
+  },
+  "stats": {
+    "publicRepos": 27,
+    "originalPublicRepos": 16,
+    "forks": 11,
+    "stars": 5,
+    "liveDeployments": 6
+  },
+  "repos": [
+    {
+      "name": "key-lento",
+      "description": "Retro 2.5D open-world crime game in the browser, built with TypeScript, Three.js and Rapier.",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/key-lento",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-27T06:44:53Z",
+      "pushedAt": "2026-12-27T13:29:17Z",
+      "topLevel": [
+        "src/",
+        "index.html",
+        "package.json",
+        "tsconfig.json"
+      ]
+    },
+    {
+      "name": "rust-and-ruin",
+      "description": "Rust and Ruin - 3D top-down post-apocalyptic survival wave shooter built in Godot 4.6 (WebGL 2.0) with Pulp Comic-Noir styling, custom Tripo 3D assets, spring-physics micro-animations, and direct Scrap armory.",
+      "language": "GDScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/rust-and-ruin",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-20T21:02:21Z",
+      "pushedAt": "2026-12-27T13:19:31Z",
+      "topLevel": [
+        "assets/",
+        "docs/",
+        "pillowfort/",
+        "scenes/",
+        "scripts/",
+        "shaders/",
+        "LICENSES.txt",
+        "default_bus_layout.tres",
+        "project.godot"
+      ]
+    },
+    {
+      "name": "beach-mafia",
+      "description": "3D isometric beachfront business and crime-syndicate simulator. TypeScript, Vite, Three.js. All models, textures, shaders and sounds generated in code.",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/beach-mafia",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-27T11:47:20Z",
+      "pushedAt": "2026-12-27T11:47:31Z",
+      "topLevel": [
+        "src/",
+        "index.html",
+        "package.json",
+        "tsconfig.json",
+        "vite.config.ts"
+      ]
+    },
+    {
+      "name": "gravelight",
+      "description": "Gravelight: an original first-person horde survival game set in a storm-bound coastal relay station. TypeScript and Three.js.",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/gravelight",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-27T06:25:04Z",
+      "pushedAt": "2026-12-27T11:44:40Z",
+      "topLevel": [
+        "src/",
+        "tests/",
+        "tools/",
+        "index.html",
+        "package.json",
+        "tsconfig.json",
+        "vite.config.ts"
+      ]
+    },
+    {
+      "name": "neon-syndicate-casino",
+      "description": "Isometric 3D casino management and security tycoon game built with TypeScript, Vite and Three.js.",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/neon-syndicate-casino",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-27T06:50:38Z",
+      "pushedAt": "2026-12-27T11:11:46Z",
+      "topLevel": [
+        "docs/",
+        "src/",
+        "tests/",
+        "index.html",
+        "package.json",
+        "tsconfig.json",
+        "vite.config.ts"
+      ]
+    },
+    {
+      "name": "thief-simulator-greenview",
+      "description": "Thief Simulator: Greenview Terrace, an isometric 3D stealth heist game in TypeScript, Vite and Three.js",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/thief-simulator-greenview",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-12-27T06:38:47Z",
+      "pushedAt": "2026-12-27T11:11:13Z",
+      "topLevel": [
+        "scripts/",
+        "src/",
+        "tests/",
+        "ARCHITECTURE.md",
+        "index.html",
+        "package.json",
+        "tsconfig.json"
+      ]
+    },
+    {
+      "name": "vaultlock",
+      "description": "Lightweight, secure standalone Windows file & folder locker in Rust (Argon2id + XChaCha20-Poly1305)",
+      "language": "Rust",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/vaultlock",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "argon2",
+        "chacha20-poly1305",
+        "egui",
+        "encryption",
+        "rust",
+        "security",
+        "windows"
+      ],
+      "createdAt": "2026-12-25T12:37:13Z",
+      "pushedAt": "2026-12-25T12:37:35Z",
+      "topLevel": [
+        "docs/",
+        "src/",
+        "tests/",
+        "Cargo.lock",
+        "Cargo.toml",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ]
+    },
+    {
+      "name": "editrim",
+      "description": "editrim — an AI-powered, local-first Canva alternative with design, edit, write, illustration and visual review.",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/editrim",
+      "liveUrl": "https://editrim.vercel.app",
+      "stars": 0,
+      "forks": 1,
+      "topics": [
+        "ai",
+        "ai-design",
+        "canva-alternative",
+        "canva-clone",
+        "design-tool",
+        "react",
+        "typescript",
+        "vercel",
+        "vercel-ai-gateway",
+        "vite"
+      ],
+      "createdAt": "2026-10-30T00:11:52Z",
+      "pushedAt": "2026-12-20T17:58:16Z",
+      "topLevel": [
+        "api/",
+        "docs/",
+        "plans/",
+        "public/",
+        "scripts/",
+        "server/",
+        "DESIGN.md",
+        "LICENSE",
+        "NOTICE",
+        "PRODUCT.md"
+      ]
+    },
+    {
+      "name": "victory-ui",
+      "description": "Victory UI - curated React component library with 500 live components in 49 families",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/victory-ui",
+      "liveUrl": "https://victoryui.vercel.app",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "component-library",
+        "design-system",
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "typescript",
+        "ui-components",
+        "victory-ui"
+      ],
+      "createdAt": "2026-11-22T03:39:10Z",
+      "pushedAt": "2026-12-19T20:52:30Z",
+      "topLevel": [
+        "app/",
+        "components/",
+        "hooks/",
+        "public/",
+        "scripts/",
+        "styles/",
+        "AGENTS.md",
+        "NOTICE",
+        "next.config.ts",
+        "package.json"
+      ]
+    },
+    {
+      "name": "Study-Forge",
+      "description": "",
+      "language": "JavaScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/Study-Forge",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-09-16T15:40:29Z",
+      "pushedAt": "2026-12-02T14:19:35Z",
+      "topLevel": [
+        "api/",
+        "cheatsheets/",
+        "icons/",
+        "AGENTS.md",
+        "StudyForge_ADGIPS_BTech_IT_Guide_4p.pdf",
+        "_redirects",
+        "app.png"
+      ]
+    },
+    {
+      "name": "call-of-zombies",
+      "description": "",
+      "language": "HTML",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/call-of-zombies",
+      "liveUrl": "https://call-of-zombies.vercel.app",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T08:19:31Z",
+      "pushedAt": "2026-11-29T11:01:36Z",
+      "topLevel": [
+        "index.html"
+      ]
+    },
+    {
+      "name": "airfetch",
+      "description": "",
+      "language": "HTML",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/airfetch",
+      "liveUrl": "https://airfetch-git-main-shubhamkvdc77-8639s-projects.vercel.app",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-29T07:05:37Z",
+      "pushedAt": "2026-11-29T07:38:58Z",
+      "topLevel": [
+        "index.html"
+      ]
+    },
+    {
+      "name": "Timecure",
+      "description": "Unstoppable Material 3 cognitive wake-up alarm, Pomodoro chronometer, MP3 trimmer & Vercel AI Gateway assistant for Android",
+      "language": "Kotlin",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/Timecure",
+      "liveUrl": "https://timecure.vercel.app",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-11-20T09:41:08Z",
+      "pushedAt": "2026-11-21T05:19:45Z",
+      "topLevel": [
+        "app/",
+        "gradle/",
+        "website/",
+        "TIMECURE_PLAN.md",
+        "TIMECURE_REVIEW_SUMMARY.md",
+        "build.gradle.kts",
+        "gradle.properties"
+      ]
+    },
+    {
+      "name": "MedPulse",
+      "description": "",
+      "language": "TypeScript",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/MedPulse",
+      "liveUrl": "https://medpulse-ai-snowy.vercel.app",
+      "stars": 1,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-10-18T12:25:29Z",
+      "pushedAt": "2026-10-25T12:19:19Z",
+      "topLevel": [
+        "docs/",
+        "src/",
+        "tests/",
+        "AGENTS.md",
+        "DESIGN.md",
+        "next.config.mjs",
+        "package.json"
+      ]
+    },
+    {
+      "name": "police-calculator",
+      "description": "",
+      "language": "Kotlin",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/police-calculator",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-06-03T12:06:47Z",
+      "pushedAt": "2026-06-09T03:32:55Z",
+      "topLevel": [
+        "app/",
+        "gradle/",
+        "build.gradle.kts",
+        "gradle.properties",
+        "gradlew",
+        "gradlew.bat"
+      ]
+    },
+    {
+      "name": "cursor",
+      "description": "",
+      "language": "HTML",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/cursor",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "createdAt": "2026-01-28T04:43:09Z",
+      "pushedAt": "2026-02-27T06:29:14Z",
+      "topLevel": [
+        "app.js",
+        "index.html",
+        "styles.css"
+      ]
+    }
+  ]
+}
