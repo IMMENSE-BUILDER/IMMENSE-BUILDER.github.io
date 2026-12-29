@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Satyam Kumar (IMMENSE-BUILDER) — Independent builder in Delhi crafting web apps, UI systems, 3D browser games, Android utilities, and Rust tools."
+    />
+    <meta property="og:title" content="Satyam Kumar — IMMENSE-BUILDER" />
+    <meta
+      property="og:description"
+      content="A compact architectural GitHub portfolio showcasing web apps, UI libraries, 3D games, Android apps, and Rust tools."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Satyam Kumar — IMMENSE-BUILDER</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var isDark = stored === "dark" || (!stored && prefersDark) || (stored === "system" && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add("dark");
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute("content", "#09090b");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DeDuPsaY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BdRnJXLR.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
