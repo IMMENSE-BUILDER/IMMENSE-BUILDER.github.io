@@ -7,7 +7,8 @@ A compact, architectural GitHub portfolio for **Satyam Kumar (`@IMMENSE-BUILDER`
 Everyone viewing the site sees the **same canonical clock, greeting, snapshot, and live GitHub data**:
 
 1. **Global synchronized clock & greeting:** Locked to `Asia/Kolkata` (`IST · UTC+5:30`), ticking in lockstep on the UTC second boundary. The greeting (`Good morning` / `Good afternoon` / `Good evening`) follows Delhi time rather than the viewer's device timezone.
-2. **Authoritative server-side sync (`.github/workflows/sync-and-deploy.yml`):**
+2. **Authoritative server-side sync (`deploy/sync-and-deploy.yml` → `.github/workflows/sync-and-deploy.yml`):**
+   - To enable the automated 30-minute server-side GraphQL sync & auto-deploy workflow on GitHub Actions, move `deploy/sync-and-deploy.yml` into `.github/workflows/sync-and-deploy.yml` (via the GitHub web UI or after running `gh auth refresh -h github.com -s workflow`) and switch **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
    - Runs automatically on every push to `main`, **every 30 minutes (`cron: "*/30 * * * *"`)**, on manual `workflow_dispatch`, and on `repository_dispatch` (`repo-updated`).
    - Executes `scripts/sync-github.mjs` to update `src/data/contributions.json` (GitHub GraphQL with public API fallback) and `src/data/live-snapshot.json` (public profile, repo metadata, stars, forks, live URLs, and top-level directory listings).
    - Commits updated snapshots when changed (`[skip ci]`), rebuilds `dist/`, and deploys directly to GitHub Pages.
