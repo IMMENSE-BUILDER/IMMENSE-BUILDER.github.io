@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-30T13:59:03.826Z",
-  "snapshotDate": "2026-12-30",
+  "syncedAt": "2026-12-30T20:41:45.863Z",
+  "snapshotDate": "2026-12-31",
   "profile": {
     "name": "Satyam kumar",
     "handle": "IMMENSE-BUILDER",
@@ -20,6 +20,35 @@
     "liveDeployments": 6
   },
   "repos": [
+    {
+      "name": "vaultlock",
+      "description": "Lightweight, secure standalone Windows file & folder locker in Rust (Argon2id + XChaCha20-Poly1305)",
+      "language": "Rust",
+      "repoUrl": "https://github.com/IMMENSE-BUILDER/vaultlock",
+      "liveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "argon2",
+        "chacha20-poly1305",
+        "egui",
+        "encryption",
+        "rust",
+        "security",
+        "windows"
+      ],
+      "createdAt": "2026-12-25T12:37:13Z",
+      "pushedAt": "2026-12-30T19:01:49Z",
+      "topLevel": [
+        "docs/",
+        "src/",
+        "tests/",
+        "Cargo.lock",
+        "Cargo.toml",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ]
+    },
     {
       "name": "key-lento",
       "description": "Retro 2.5D open-world crime game in the browser, built with TypeScript, Three.js and Rapier.",
@@ -141,35 +170,6 @@
         "index.html",
         "package.json",
         "tsconfig.json"
-      ]
-    },
-    {
-      "name": "vaultlock",
-      "description": "Lightweight, secure standalone Windows file & folder locker in Rust (Argon2id + XChaCha20-Poly1305)",
-      "language": "Rust",
-      "repoUrl": "https://github.com/IMMENSE-BUILDER/vaultlock",
-      "liveUrl": "",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "argon2",
-        "chacha20-poly1305",
-        "egui",
-        "encryption",
-        "rust",
-        "security",
-        "windows"
-      ],
-      "createdAt": "2026-12-25T12:37:13Z",
-      "pushedAt": "2026-12-25T12:37:35Z",
-      "topLevel": [
-        "docs/",
-        "src/",
-        "tests/",
-        "Cargo.lock",
-        "Cargo.toml",
-        "LICENSE-APACHE",
-        "LICENSE-MIT"
       ]
     },
     {
