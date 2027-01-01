@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2027-01-01T12:29:49.622Z",
-  "snapshotDate": "2027-01-01",
+  "syncedAt": "2027-01-01T20:26:06.250Z",
+  "snapshotDate": "2027-01-02",
   "profile": {
     "name": "Satyam kumar",
     "handle": "IMMENSE-BUILDER",
@@ -317,7 +317,7 @@
       "description": "",
       "language": "TypeScript",
       "repoUrl": "https://github.com/IMMENSE-BUILDER/MedPulse",
-      "liveUrl": "https://medpulse-ai-snowy.vercel.app",
+      "liveUrl": "https://medpulseai.vercel.app",
       "stars": 1,
       "forks": 0,
       "topics": [],
